@@ -1,0 +1,16 @@
+{
+  "name": "ai-crypto-dev",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev -w @aicrypto/backend",
+    "dev:web": "npm run dev -w @aicrypto/web",
+    "build:shared": "npm run build -w @aicrypto/shared",
+    "postinstall": "npm run build:shared",
+    "build": "npm run build -ws",
+    "lint": "npm run lint -ws"
+  }
+}

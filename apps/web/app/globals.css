@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:wght@400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --bg: #f6f1e9;
+  --bg-soft: #fbf7f1;
+  --surface: rgba(255, 255, 255, 0.82);
+  --surface-strong: #ffffff;
+  --border: rgba(54, 45, 38, 0.12);
+  --text: #1f1a15;
+  --muted: #6b6157;
+  --accent: #c35a3f;
+  --accent-strong: #a64a34;
+  --shadow: 0 24px 60px rgba(33, 25, 18, 0.08);
+  --shadow-soft: 0 12px 30px rgba(33, 25, 18, 0.06);
+}
+
+body {
+  margin: 0;
+  font-family: "Instrument Sans", "IBM Plex Sans", sans-serif;
+  background:
+    radial-gradient(1200px 700px at 10% -10%, rgba(234, 208, 176, 0.7), transparent 60%),
+    radial-gradient(1000px 800px at 90% 0%, rgba(237, 222, 200, 0.6), transparent 55%),
+    linear-gradient(180deg, var(--bg) 0%, #f3efe6 50%, #f0ece5 100%);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Instrument Serif", "Instrument Sans", serif;
+  letter-spacing: -0.01em;
+}
+
+code,
+pre,
+.font-mono {
+  font-family: "IBM Plex Mono", "SFMono-Regular", "Menlo", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
